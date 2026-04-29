@@ -1,0 +1,9 @@
+services:
+  weather-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: weather-mcp:latest
+    container_name: weather-mcp-server
+    stdin_open: true
+    tty: true
